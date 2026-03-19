@@ -1,5 +1,5 @@
 <script setup>
-import { ref } from 'vue'
+import { ref } from 'vue';
 import EjemploComposition from './components/EjemploComposition.vue';
 import FormularioContacto from './components/FormularioContacto.vue';
 import AlertComponent from './components/AlertComponent.vue';
